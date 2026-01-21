@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <!-- PENGATURAN DASAR WEBSITE -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- JUDUL WEBSITE (MUNCUL DI TAB BROWSER & GOOGLE) -->
+    <title>IronCut Barbershop</title>
+
+    <!-- FONT GOOGLE (JANGAN DIHAPUS KALAU MAU DESAIN TETAP SAMA) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ICON (WHATSAPP, INSTAGRAM, MAPS, DLL) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- FILE CSS UTAMA -->
+    <link rel="stylesheet" href="barbershop.css" />
+  </head>
+
+  <body>
+    <!-- ================= HERO / BAGIAN ATAS ================= -->
+    <header>
+      <div class="container hero">
+        <h1>
+          <!-- NAMA BARBERSHOP (BOLEH DIGANTI) -->
+          <span>IRONCUT</span>
+          BARBERSHOP
+        </h1>
+
+        <!-- DESKRIPSI SINGKAT -->
+        <p>
+          Potongan rapi, maskulin, dan presisi. Bukan sekadar cukur, ini soal
+          gaya dan kepercayaan diri.
+        </p>
+
+        <!-- TOMBOL MENUJU KONTAK -->
+        <a href="#contact" class="btn">Lihat Kontak Kami</a>
+      </div>
+    </header>
+
+    <!-- ================= LAYANAN & HARGA ================= -->
+    <section>
+      <div class="container">
+        <h2>Layanan & Harga</h2>
+
+        <div class="grid grid-3">
+          <!-- === LAYANAN 1 === -->
+          <div class="service-card">
+            <!-- GANTI GAMBAR DI ATTRIBUTE src -->
+            <img
+              src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a"
+              alt="Classic Cut"
+            />
+
+            <h3>Classic Cut</h3>
+            <p>Potongan klasik rapi untuk aktivitas sehari-hari.</p>
+
+            <!-- GANTI HARGA -->
+            <p class="price">Rp40.000</p>
+          </div>
+
+          <!-- === LAYANAN 2 === -->
+          <div class="service-card">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661645818605-61e1ef1f14e0"
+              alt="Fade & Modern Cut"
+            />
+            <h3>Fade & Modern Cut</h3>
+            <p>Low, mid, atau high fade yang modern.</p>
+            <p class="price">Rp50.000</p>
+          </div>
+
+          <!-- === LAYANAN 3 === -->
+          <div class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1657105052497-f996284ffff8"
+              alt="Haircut + Beard"
+            />
+            <h3>Haircut + Beard</h3>
+            <p>Paket rambut + jenggot.</p>
+            <p class="price">Rp65.000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERI ================= -->
+    <section>
+      <div class="container">
+        <h2>Galeri Hasil Potongan</h2>
+
+        <!-- GANTI / TAMBAH GAMBAR DI SINI -->
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033" />
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70" />
+          <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65" />
+          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INFO JAM & LOKASI ================= -->
+    <section>
+      <div class="container">
+        <h2>Informasi</h2>
+
+        <div class="info">
+          <!-- JAM BUKA -->
+          <div class="card">
+            <h3>Jam Buka</h3>
+            <p>Senin – Minggu</p>
+            <p>10.00 – 21.00 WIB</p>
+          </div>
+
+          <!-- ALAMAT -->
+          <div class="card">
+            <h3>Lokasi</h3>
+            <p>Jl. Contoh No. 123</p>
+            <p>Jakarta Selatan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KONTAK ================= -->
+    <section id="contact">
+      <div class="container">
+        <h2>Hubungi Kami</h2>
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/6281234567890">
+          WhatsApp: +62 812-3456-7890
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <p>© 2026 Ironcut Barbershop</p>
+    </footer>
+
+    <!-- TOMBOL WHATSAPP MELAYANG -->
+    <a href="https://wa.me/6281234567890" class="wa-floating">
+      Booking WhatsApp
+    </a>
+  </body>
+</html>
