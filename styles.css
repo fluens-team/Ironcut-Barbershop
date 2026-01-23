@@ -1,22 +1,19 @@
 :root {
-  /* WARNA LATAR BELAKANG UTAMA WEBSITE */
-  --bg: #0f0f0f;
 
-  /* WARNA CARD / BOX */
+  /* ===== DAPAT DIMODIFIKASI ===== */
+
+  --bg: #0f0f0f;
   --surface: #1a1a1a;
   --surface-light: #222;
-
-  /* WARNA TEKS */
   --text: #e5e5e5;
   --muted: #a3a3a3;
-
-  /* WARNA UTAMA BRAND (EMAS) */
   --accent: #c7a14a;
   --accent-dark: #a8873a;
   --accent-light: #d8b86c;
-
-  /* WARNA KHUSUS WHATSAPP */
   --success: #25d366;
+
+  /* ===== DAPAT DIMODIFIKASI (END) ===== */
+
 }
 
 
