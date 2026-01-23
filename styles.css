@@ -1,5 +1,4 @@
 :root {
-
   /* ===== DAPAT DIMODIFIKASI ===== */
 
   --bg: #0f0f0f;
@@ -13,9 +12,7 @@
   --success: #25d366;
 
   /* ===== DAPAT DIMODIFIKASI (END) ===== */
-
 }
-
 
 * {
   box-sizing: border-box;
@@ -50,13 +47,25 @@ a {
 /* Header & Hero */
 header {
   min-height: 100vh;
-  background:
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.95)),
-    url("https://images.unsplash.com/photo-1599351431613-18ef1fdd27e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80")
-      center/cover;
+  background: center/cover;
   display: flex;
   align-items: center;
   position: relative;
+  z-index: 1;
+}
+
+header::after {
+  content: "";
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 1)
+  );
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
 }
 
 .hero {

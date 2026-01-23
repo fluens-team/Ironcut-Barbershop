@@ -19,19 +19,22 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    
+
     <!-- ===== DAPAT DIMODIFIKASI (END) ===== -->
 
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-
   </head>
 
   <body>
     <!-- ===== DAPAT DIMODIFIKASI ===== -->
-    <header>
+    <header
+      style="
+        background-image: url(https://images.unsplash.com/photo-1599351431613-18ef1fdd27e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80);
+      "
+    >
       <div class="container hero">
         <h1>
           <span>IRONCUT</span>
@@ -54,35 +57,40 @@
         <div class="grid grid-3">
 
           <div class="service-card">
-            <img
-              src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a"
-              alt="Classic Cut"
-            />
+            <div class="service-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a"
+                alt="Classic Cut"
+              />
+            </div>
             <h3>Classic Cut</h3>
             <p>Potongan klasik rapi untuk aktivitas sehari-hari.</p>
             <p class="price">Rp40.000</p>
           </div>
 
           <div class="service-card">
-            <img
-              src="https://plus.unsplash.com/premium_photo-1661645818605-61e1ef1f14e0"
-              alt="Fade & Modern Cut"
-            />
+            <div class="service-img-wrapper">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1661645818605-61e1ef1f14e0"
+                alt="Fade & Modern Cut"
+              />
+            </div>
             <h3>Fade & Modern Cut</h3>
             <p>Low, mid, atau high fade yang modern.</p>
             <p class="price">Rp50.000</p>
           </div>
 
           <div class="service-card">
-            <img
-              src="https://images.unsplash.com/photo-1657105052497-f996284ffff8"
-              alt="Haircut + Beard"
-            />
+            <div class="service-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1657105052497-f996284ffff8"
+                alt="Haircut + Beard"
+              />
+            </div>
             <h3>Haircut + Beard</h3>
             <p>Paket rambut + jenggot.</p>
             <p class="price">Rp65.000</p>
           </div>
-
         </div>
       </div>
     </section>
@@ -91,10 +99,18 @@
       <div class="container">
         <h2>Galeri Hasil Potongan</h2>
         <div class="gallery">
-          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033" />
-          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70" />
-          <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65" />
-          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486" />
+          <img
+            src="https://images.unsplash.com/photo-1621605815971-fbc98d665033"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1593702295094-aea22597af65"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1605497788044-5a32c7078486"
+          />
         </div>
       </div>
     </section>
@@ -123,15 +139,12 @@
       <div class="container">
         <h2>Hubungi Kami</h2>
         <div class="contact-grid">
-
           <div class="contact-item">
             <div class="contact-icon">
               <i class="fab fa-whatsapp"></i>
             </div>
             <h3>WhatsApp</h3>
-            <p>
-              Booking atau konsultasi gaya langsung via WhatsApp.
-            </p>
+            <p>Booking atau konsultasi gaya langsung via WhatsApp.</p>
             <a href="https://wa.me/6281234567890" class="contact-link">
               +62 812-3456-7890
             </a>
@@ -171,7 +184,6 @@
               </a>
             </div>
           </div>
-
         </div>
       </div>
     </section>
